@@ -12,7 +12,18 @@
         <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
             <div class="bg-white dark:bg-white overflow-hidden shadow-sm sm:rounded-lg">
                 <div class="p-6 text-dark dark:text-dark">
-                    {{ __("You're logged in!") }}
+                                        <a href="{{ route('visite') }}">Add Visite</a>
+                  <table border="1">
+                    <thead>
+                        <th>Name</th>
+                        <th>age</th>
+                        <th>ville</th>
+                        <th>adresse</th>
+                    </thead>
+                    <tbody>
+
+                    </tbody>
+                  </table>
                 </div>
             </div>
         </div>
